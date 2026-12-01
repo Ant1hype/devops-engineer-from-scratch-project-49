@@ -8,6 +8,7 @@ def generate_question():
     correct_answer = 'yes' if is_prime(number) else 'no'
     return number, correct_answer
 
+
 def is_prime(number):
     if number < 2:
         return False

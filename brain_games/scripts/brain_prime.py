@@ -3,7 +3,10 @@ from brain_games.games.game_engine import play_games
 
 
 def main():
-    DESCRIPTION = 'Answer "yes" if given number is prime. Otherwise answer "no".'
+    DESCRIPTION = (
+        'Answer "yes" if given number is prime. '
+        'Otherwise answer "no".'
+    )
     play_games(DESCRIPTION, prime)
 
 

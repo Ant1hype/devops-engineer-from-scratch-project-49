@@ -1,6 +1,10 @@
 from random import choice, randint
 
-from brain_games.games.constants import START_RANDOM_RANGE, END_RANDOM_RANGE, OPERATORS
+from brain_games.games.constants import (
+    END_RANDOM_RANGE,
+    OPERATORS,
+    START_RANDOM_RANGE,
+)
 
 
 def generate_question():
