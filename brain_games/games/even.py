@@ -1,6 +1,6 @@
 from random import randint
 
-from brain_games.games.start_end import END_RANDOM_RANGE, START_RANDOM_RANGE
+from brain_games.games.constants import END_RANDOM_RANGE, START_RANDOM_RANGE
 
 
 def is_even(number):
