@@ -21,4 +21,4 @@ def play_games(DESCRIPTION, module_with_game):
             print(f"Let's try again, {name}!")
             return
     
-    print(f"Congratulations, {name}")
+    print(f"Congratulations, {name}!")
